@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: iot-gateway-service
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/iot-gateway-service
